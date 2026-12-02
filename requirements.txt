@@ -1,0 +1,4 @@
+pandas>=3.0,<3.2
+numpy>=2.4,<3
+pyarrow>=23,<27
+jupyterlab>=4.4,<5
